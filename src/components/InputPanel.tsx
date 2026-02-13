@@ -148,6 +148,19 @@ export default function InputPanel({ inputs, onChange }: InputPanelProps) {
             Withdrawals before age 59.5 may incur a 10% early withdrawal penalty
           </p>
         )}
+        {inputs.withdrawalAge >= 18 && (
+          <div className="mt-2 text-xs text-gray-500 bg-gray-100 rounded-lg p-3">
+            <p className="font-medium text-gray-700 mb-1">Penalty-free withdrawal exceptions after age 18:</p>
+            <ul className="list-disc list-inside space-y-0.5">
+              <li>Higher education expenses</li>
+              <li>First-time home purchase (up to $10,000)</li>
+              <li>Birth or adoption expenses (up to $5,000)</li>
+              <li>Qualifying medical expenses</li>
+              <li>Disability or terminal illness</li>
+            </ul>
+            <p className="mt-1 text-gray-400 italic">Note: earnings on withdrawals are still taxed as ordinary income.</p>
+          </div>
+        )}
       </div>
     </div>
   );
