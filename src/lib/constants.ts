@@ -14,7 +14,7 @@ export const DEFAULT_INPUTS = {
   annualPersonal: 2500,
   annualEmployer: 0,
   returnRate: 0.10,
-  withdrawalAge: 55,
+  withdrawalAge: 18,
 };
 
 export const MILESTONE_AGES = [18, 27, 55];

@@ -39,7 +39,7 @@ export default function ContributionBreakdown({
         ))}
       </div>
       {/* Legend */}
-      <div className="grid grid-cols-2 gap-2 mt-3">
+      <div className="flex flex-col gap-2 mt-3">
         {segments.map((seg) => (
           <div key={seg.label} className="flex items-center gap-2 text-sm">
             <div className={`w-3 h-3 rounded-full ${seg.color} shrink-0`} />
